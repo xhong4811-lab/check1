@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>18+ 年龄验证</title>
+  <style>
+    body{
+      margin:0;
+      background:#111;
+      color:#fff;
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      height:100vh;
+    }
+    .box{
+      text-align:center;
+      width:90%;
+      max-width:420px;
+      background:#1b1f27;
+      padding:28px;
+      border-radius:16px;
+    }
+    .bar{height:10px;background:#333;border-radius:999px;overflow:hidden;margin:18px 0;}
+    .fill{height:100%;width:0;background:#4da3ff;animation:load 3s linear forwards;}
+    @keyframes load{from{width:0}to{width:100}}
+    #result{display:none}
+  </style>
+</head>
+<body>
+  <div class="box" id="verify">
+    <h2>🔞 18+ 年龄验证</h2>
+    <p>正在验证您的年龄，请稍候…</p>
+    <div class="bar"><div class="fill"></div></div>
+  </div>
+
+  <div class="box" id="result">
+    <h1>😂 就你还想看黄片？</h1>
+    <p>骗到你了，快去睡觉。</p>
+  </div>
+
+  <script>
+    setTimeout(function(){
+      document.getElementById('verify').style.display='none';
+      document.getElementById('result').style.display='block';
+      document.title='😂 就你还想看黄片？';
+    },3000);
+  </script>
+</body>
+</html>
